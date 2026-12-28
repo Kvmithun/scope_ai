@@ -1,0 +1,98 @@
+{
+  "browser": "161.0.8219.4",
+  "turns": [
+    {
+      "text": "I need online payments.",
+      "reply": "Sure, we can add online payment functionality to your site.\n\nWhich Indian payment gateway(s) would you like us to integrate (e.g., Razorpay, Paytm, Instamojo)?",
+      "used_groq": true,
+      "intent": "update"
+    },
+    {
+      "text": "I changed my mind. I don't need payments anymore.",
+      "reply": "I’ve updated your project scope to reflect that you no longer need a payment gateway integration.\n\nCould you let me know the main purpose of your website so we can define the project type?",
+      "used_groq": true,
+      "intent": "removal"
+    }
+  ],
+  "scope": {
+    "business_name": null,
+    "business_category": null,
+    "location": null,
+    "objective": null,
+    "target_customers": null,
+    "existing_website": null,
+    "booking_mode": null,
+    "industry": null,
+    "business_description": "I need online payments.",
+    "project_type": null,
+    "selected_package": null,
+    "required_pages": null,
+    "product_count": null,
+    "required_features": [],
+    "optional_features": [],
+    "excluded_features": [
+      "Online payments"
+    ],
+    "future_features": [],
+    "shopping_cart": null,
+    "payment_gateway": false,
+    "authentication": null,
+    "admin_dashboard": null,
+    "whatsapp_integration": null,
+    "whatsapp_automation": null,
+    "cms_required": null,
+    "seo_level": null,
+    "integrations": [],
+    "budget_min": null,
+    "budget_max": null,
+    "currency": "INR",
+    "deadline": null,
+    "maintenance_required": null,
+    "care": null,
+    "missing_information": [
+      "project_type",
+      "budget_max",
+      "deadline"
+    ],
+    "contradictions": [],
+    "evidence": [
+      "I need online payments.",
+      "I changed my mind. I don't need payments anymore."
+    ],
+    "skipped": []
+  },
+  "title": "New discovery",
+  "estimate": {
+    "package": "Needs Clarification",
+    "regular_gap": null,
+    "promotional_gap": null,
+    "optional_items": [],
+    "reason": "The service depends on what visitors need to do.",
+    "alternative": "Start with a single enquiry page and request a separate quote before expanding.",
+    "included": "The service depends on what visitors need to do.",
+    "unknown": [
+      "Solution design"
+    ],
+    "risks": [
+      "Incomplete brief"
+    ],
+    "items": [],
+    "base": null,
+    "regular": null,
+    "maximum": null,
+    "conditional": null,
+    "offer_base": null,
+    "monthly": null,
+    "difference": null,
+    "budget": "Unconfirmed",
+    "milestones_paise": [],
+    "terms": "First 10 confirmed projects only, subject to slot confirmation and 50% advance by expiry. No stacked discounts. Two consolidated design revisions and defined bug-fix warranty. Extra scope billed separately. GST as applicable, domain and hosting unless agreed, transaction and third-party charges excluded. Human quotation required.",
+    "expiry": "2027-01-31",
+    "source": "https://www.cynbit.in/website-development",
+    "version": 1,
+    "completeness": 0,
+    "compatibility": "Assessment needed",
+    "readiness": "More details needed"
+  },
+  "restored": true
+}

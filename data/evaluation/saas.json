@@ -1,0 +1,96 @@
+{
+  "browser": "161.0.8219.4",
+  "turns": [
+    {
+      "text": "I want to build a subscription-based SaaS platform with user accounts, dashboards, analytics and APIs.",
+      "reply": "Got it – you’re looking to launch a subscription‑based SaaS with user accounts, dashboards, analytics, and API access. We’ll need to flesh out some details to scope the project accurately.\n\nWhat type of content or services will your SaaS provide to subscribers, and who is your target audience?",
+      "used_groq": true,
+      "intent": "update"
+    }
+  ],
+  "scope": {
+    "business_name": null,
+    "business_category": "SaaS",
+    "location": null,
+    "objective": "SaaS",
+    "target_customers": null,
+    "existing_website": null,
+    "booking_mode": null,
+    "industry": "Software",
+    "business_description": "I want to build a subscription-based SaaS platform with user accounts, dashboards, analytics and APIs.",
+    "project_type": "SaaS",
+    "selected_package": null,
+    "required_pages": null,
+    "product_count": null,
+    "required_features": [
+      "User Accounts",
+      "Dashboards",
+      "APIs",
+      "Analytics"
+    ],
+    "optional_features": [],
+    "excluded_features": [],
+    "future_features": [],
+    "shopping_cart": null,
+    "payment_gateway": null,
+    "authentication": true,
+    "admin_dashboard": true,
+    "whatsapp_integration": null,
+    "whatsapp_automation": null,
+    "cms_required": null,
+    "seo_level": null,
+    "integrations": [],
+    "budget_min": null,
+    "budget_max": null,
+    "currency": "INR",
+    "deadline": null,
+    "maintenance_required": null,
+    "care": null,
+    "missing_information": [
+      "budget_max",
+      "deadline"
+    ],
+    "contradictions": [],
+    "evidence": [
+      "I want to build a subscription-based SaaS platform with user accounts, dashboards, analytics and APIs."
+    ],
+    "skipped": []
+  },
+  "title": "Software Platform",
+  "estimate": {
+    "package": "Custom Web Application",
+    "regular_gap": null,
+    "promotional_gap": null,
+    "optional_items": [],
+    "reason": "A shared application needs persistent data, account controls or live availability.",
+    "alternative": "A smaller Launch Website site costs ₹9,999 regular. Combine content into 3 pages and start with a contact form. Defer extra pages, integrations and custom workflows until a later phase.",
+    "included": "Frontend and backend, database, authentication, admin dashboard, API integrations, custom workflows, deployment, documentation",
+    "unknown": [],
+    "risks": [
+      "Incomplete brief",
+      "Starting price only"
+    ],
+    "items": [],
+    "base": 59999,
+    "regular": 59999,
+    "maximum": null,
+    "conditional": 35000,
+    "offer_base": 35000,
+    "monthly": null,
+    "difference": null,
+    "budget": "Unconfirmed",
+    "milestones_paise": [
+      2999950,
+      1799970,
+      1199980
+    ],
+    "terms": "First 10 confirmed projects only, subject to slot confirmation and 50% advance by expiry. No stacked discounts. Two consolidated design revisions and defined bug-fix warranty. Extra scope billed separately. GST as applicable, domain and hosting unless agreed, transaction and third-party charges excluded. Human quotation required.",
+    "expiry": "2027-01-31",
+    "source": "https://www.cynbit.in/website-development",
+    "version": 1,
+    "completeness": 60,
+    "compatibility": "Compatible",
+    "readiness": "More details needed"
+  },
+  "restored": true
+}

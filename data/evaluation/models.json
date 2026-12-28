@@ -1,0 +1,571 @@
+{
+  "logistic": {
+    "validation": {
+      "AI Automation": {
+        "precision": 0.7692307692307693,
+        "recall": 1.0,
+        "f1-score": 0.8695652173913043,
+        "support": 10.0
+      },
+      "Business Pro": {
+        "precision": 0.7142857142857143,
+        "recall": 0.5,
+        "f1-score": 0.5882352941176471,
+        "support": 10.0
+      },
+      "Business Website": {
+        "precision": 0.45454545454545453,
+        "recall": 0.5,
+        "f1-score": 0.47619047619047616,
+        "support": 10.0
+      },
+      "Custom Web Application": {
+        "precision": 0.25,
+        "recall": 0.3,
+        "f1-score": 0.2727272727272727,
+        "support": 10.0
+      },
+      "E-commerce": {
+        "precision": 1.0,
+        "recall": 0.5,
+        "f1-score": 0.6666666666666666,
+        "support": 10.0
+      },
+      "Launch Website": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 10.0
+      },
+      "Needs Clarification": {
+        "precision": 0.6666666666666666,
+        "recall": 0.4,
+        "f1-score": 0.5,
+        "support": 10.0
+      },
+      "Website Maintenance": {
+        "precision": 0.1875,
+        "recall": 0.3,
+        "f1-score": 0.23076923076923078,
+        "support": 10.0
+      },
+      "Website Redesign": {
+        "precision": 0.2857142857142857,
+        "recall": 0.4,
+        "f1-score": 0.3333333333333333,
+        "support": 10.0
+      },
+      "accuracy": 0.43333333333333335,
+      "macro avg": {
+        "precision": 0.4808825433825434,
+        "recall": 0.43333333333333335,
+        "f1-score": 0.4374986101328812,
+        "support": 90.0
+      },
+      "weighted avg": {
+        "precision": 0.4808825433825433,
+        "recall": 0.43333333333333335,
+        "f1-score": 0.4374986101328813,
+        "support": 90.0
+      }
+    },
+    "challenge": {
+      "AI Automation": {
+        "precision": 1.0,
+        "recall": 0.5,
+        "f1-score": 0.6666666666666666,
+        "support": 2.0
+      },
+      "Business Pro": {
+        "precision": 0.6666666666666666,
+        "recall": 1.0,
+        "f1-score": 0.8,
+        "support": 2.0
+      },
+      "Business Website": {
+        "precision": 0.5,
+        "recall": 1.0,
+        "f1-score": 0.6666666666666666,
+        "support": 2.0
+      },
+      "Custom Web Application": {
+        "precision": 0.6666666666666666,
+        "recall": 1.0,
+        "f1-score": 0.8,
+        "support": 2.0
+      },
+      "E-commerce": {
+        "precision": 0.6666666666666666,
+        "recall": 1.0,
+        "f1-score": 0.8,
+        "support": 2.0
+      },
+      "Launch Website": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 2.0
+      },
+      "Needs Clarification": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 2.0
+      },
+      "Website Maintenance": {
+        "precision": 1.0,
+        "recall": 0.5,
+        "f1-score": 0.6666666666666666,
+        "support": 2.0
+      },
+      "Website Redesign": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 2.0
+      },
+      "accuracy": 0.6666666666666666,
+      "macro avg": {
+        "precision": 0.6111111111111112,
+        "recall": 0.6666666666666666,
+        "f1-score": 0.6000000000000001,
+        "support": 18.0
+      },
+      "weighted avg": {
+        "precision": 0.6111111111111112,
+        "recall": 0.6666666666666666,
+        "f1-score": 0.6000000000000001,
+        "support": 18.0
+      }
+    },
+    "labels": [
+      "AI Automation",
+      "Business Pro",
+      "Business Website",
+      "Custom Web Application",
+      "E-commerce",
+      "Launch Website",
+      "Needs Clarification",
+      "Website Maintenance",
+      "Website Redesign"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2
+      ]
+    ],
+    "errors": [
+      [
+        "Just a little portfolio and a way to call me",
+        "Launch Website",
+        "Needs Clarification"
+      ],
+      [
+        "Need three pages for my band",
+        "Launch Website",
+        "Business Website"
+      ],
+      [
+        "Robot to answer leads",
+        "AI Automation",
+        "Business Website"
+      ],
+      [
+        "Backup my blog every Friday",
+        "Website Maintenance",
+        "Business Pro"
+      ],
+      [
+        "How does this work",
+        "Needs Clarification",
+        "Custom Web Application"
+      ],
+      [
+        "Have a vague idea",
+        "Needs Clarification",
+        "E-commerce"
+      ]
+    ]
+  },
+  "svm": {
+    "validation": {
+      "AI Automation": {
+        "precision": 0.8333333333333334,
+        "recall": 1.0,
+        "f1-score": 0.9090909090909091,
+        "support": 10.0
+      },
+      "Business Pro": {
+        "precision": 0.625,
+        "recall": 0.5,
+        "f1-score": 0.5555555555555556,
+        "support": 10.0
+      },
+      "Business Website": {
+        "precision": 0.38461538461538464,
+        "recall": 0.5,
+        "f1-score": 0.43478260869565216,
+        "support": 10.0
+      },
+      "Custom Web Application": {
+        "precision": 0.15384615384615385,
+        "recall": 0.2,
+        "f1-score": 0.17391304347826086,
+        "support": 10.0
+      },
+      "E-commerce": {
+        "precision": 0.8333333333333334,
+        "recall": 0.5,
+        "f1-score": 0.625,
+        "support": 10.0
+      },
+      "Launch Website": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 10.0
+      },
+      "Needs Clarification": {
+        "precision": 0.5,
+        "recall": 0.4,
+        "f1-score": 0.4444444444444444,
+        "support": 10.0
+      },
+      "Website Maintenance": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 10.0
+      },
+      "Website Redesign": {
+        "precision": 0.36363636363636365,
+        "recall": 0.4,
+        "f1-score": 0.38095238095238093,
+        "support": 10.0
+      },
+      "accuracy": 0.3888888888888889,
+      "macro avg": {
+        "precision": 0.41041828541828546,
+        "recall": 0.3888888888888889,
+        "f1-score": 0.3915265491352448,
+        "support": 90.0
+      },
+      "weighted avg": {
+        "precision": 0.4104182854182854,
+        "recall": 0.3888888888888889,
+        "f1-score": 0.39152654913524476,
+        "support": 90.0
+      }
+    },
+    "challenge": {
+      "AI Automation": {
+        "precision": 1.0,
+        "recall": 0.5,
+        "f1-score": 0.6666666666666666,
+        "support": 2.0
+      },
+      "Business Pro": {
+        "precision": 0.6666666666666666,
+        "recall": 1.0,
+        "f1-score": 0.8,
+        "support": 2.0
+      },
+      "Business Website": {
+        "precision": 0.5,
+        "recall": 1.0,
+        "f1-score": 0.6666666666666666,
+        "support": 2.0
+      },
+      "Custom Web Application": {
+        "precision": 0.6666666666666666,
+        "recall": 1.0,
+        "f1-score": 0.8,
+        "support": 2.0
+      },
+      "E-commerce": {
+        "precision": 0.6666666666666666,
+        "recall": 1.0,
+        "f1-score": 0.8,
+        "support": 2.0
+      },
+      "Launch Website": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 2.0
+      },
+      "Needs Clarification": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 2.0
+      },
+      "Website Maintenance": {
+        "precision": 1.0,
+        "recall": 0.5,
+        "f1-score": 0.6666666666666666,
+        "support": 2.0
+      },
+      "Website Redesign": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 2.0
+      },
+      "accuracy": 0.6666666666666666,
+      "macro avg": {
+        "precision": 0.6111111111111112,
+        "recall": 0.6666666666666666,
+        "f1-score": 0.6000000000000001,
+        "support": 18.0
+      },
+      "weighted avg": {
+        "precision": 0.6111111111111112,
+        "recall": 0.6666666666666666,
+        "f1-score": 0.6000000000000001,
+        "support": 18.0
+      }
+    },
+    "labels": [
+      "AI Automation",
+      "Business Pro",
+      "Business Website",
+      "Custom Web Application",
+      "E-commerce",
+      "Launch Website",
+      "Needs Clarification",
+      "Website Maintenance",
+      "Website Redesign"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2
+      ]
+    ],
+    "errors": [
+      [
+        "Just a little portfolio and a way to call me",
+        "Launch Website",
+        "Needs Clarification"
+      ],
+      [
+        "Need three pages for my band",
+        "Launch Website",
+        "Business Website"
+      ],
+      [
+        "Robot to answer leads",
+        "AI Automation",
+        "Business Website"
+      ],
+      [
+        "Backup my blog every Friday",
+        "Website Maintenance",
+        "Business Pro"
+      ],
+      [
+        "How does this work",
+        "Needs Clarification",
+        "Custom Web Application"
+      ],
+      [
+        "Have a vague idea",
+        "Needs Clarification",
+        "E-commerce"
+      ]
+    ]
+  },
+  "selected": "logistic"
+}

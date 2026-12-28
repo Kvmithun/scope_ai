@@ -1,0 +1,89 @@
+{
+  "browser": "161.0.8219.4",
+  "turns": [
+    {
+      "text": "I want a website like Amazon for ₹5,000.",
+      "reply": "A single-seller store starts at ₹39,999 regular. An independent seller marketplace needs a separate technical assessment. Your ₹5,000 budget falls short of the regular store price. A marketplace needs separate seller, ordering and fulfilment workflows. To test demand, a Launch Website enquiry site is ₹9,999 regular. It would have no checkout, seller dashboard or order tracking.\n\nWill you sell your own stock or host other sellers?",
+      "used_groq": true,
+      "intent": "update"
+    }
+  ],
+  "scope": {
+    "business_name": null,
+    "business_category": null,
+    "location": null,
+    "objective": "Define a marketplace launch",
+    "target_customers": null,
+    "existing_website": null,
+    "booking_mode": null,
+    "industry": null,
+    "business_description": "I want a website like Amazon for ₹5,000.",
+    "project_type": "Marketplace",
+    "selected_package": null,
+    "required_pages": null,
+    "product_count": null,
+    "required_features": [],
+    "optional_features": [],
+    "excluded_features": [],
+    "future_features": [],
+    "shopping_cart": null,
+    "payment_gateway": null,
+    "authentication": null,
+    "admin_dashboard": null,
+    "whatsapp_integration": null,
+    "whatsapp_automation": null,
+    "cms_required": null,
+    "seo_level": null,
+    "integrations": [],
+    "budget_min": null,
+    "budget_max": 5000,
+    "currency": "INR",
+    "deadline": null,
+    "maintenance_required": null,
+    "care": null,
+    "missing_information": [
+      "required_features",
+      "deadline"
+    ],
+    "contradictions": [],
+    "evidence": [
+      "I want a website like Amazon for ₹5,000."
+    ],
+    "skipped": []
+  },
+  "title": "Online Marketplace",
+  "estimate": {
+    "package": "Needs Clarification",
+    "regular_gap": null,
+    "promotional_gap": null,
+    "optional_items": [],
+    "reason": "Confirm who sells and fulfils orders before selecting a store or a custom marketplace.",
+    "alternative": "A marketplace needs separate seller, ordering and fulfilment workflows. To test demand, a Launch Website enquiry site is ₹9,999 regular. It would have no checkout, seller dashboard or order tracking.",
+    "included": "Confirm who sells and fulfils orders before selecting a store or a custom marketplace.",
+    "unknown": [
+      "Seller model, payments and fulfilment",
+      "Solution design"
+    ],
+    "risks": [
+      "Incomplete brief"
+    ],
+    "items": [],
+    "base": null,
+    "regular": null,
+    "maximum": null,
+    "conditional": null,
+    "offer_base": null,
+    "monthly": null,
+    "difference": null,
+    "budget": "Unconfirmed",
+    "milestones_paise": [],
+    "terms": "First 10 confirmed projects only, subject to slot confirmation and 50% advance by expiry. No stacked discounts. Two consolidated design revisions and defined bug-fix warranty. Extra scope billed separately. GST as applicable, domain and hosting unless agreed, transaction and third-party charges excluded. Human quotation required.",
+    "expiry": "2027-01-31",
+    "source": "https://www.cynbit.in/website-development",
+    "version": 1,
+    "completeness": 60,
+    "compatibility": "Assessment needed",
+    "readiness": "More details needed"
+  },
+  "restored": true
+}

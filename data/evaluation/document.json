@@ -1,0 +1,110 @@
+{
+  "browser": "161.0.8219.4",
+  "turns": [
+    {
+      "text": null,
+      "reply": "I found a store brief for 50 products with online payments. Initial setup covers 25 products. Would you like to launch with all 50 or add the rest in a second phase?",
+      "used_groq": true,
+      "intent": "document"
+    }
+  ],
+  "retries": [
+    {
+      "delay": 5,
+      "status": 200
+    }
+  ],
+  "scope": {
+    "business_name": null,
+    "business_category": "Motorcycle Accessories",
+    "location": null,
+    "objective": "Present services online",
+    "target_customers": null,
+    "existing_website": null,
+    "booking_mode": null,
+    "industry": "Automotive Retail",
+    "business_description": "[Page 1]  Motorcycle Accessories · Automotive Retail · E-commerce Website · Products 50 · Requested deadline 30 days\n[Page 1] Required  UPI, Card payments, shopping cart, payment gateway\n[Page 1] Client budget  ₹20,000.0",
+    "project_type": "E-commerce Website",
+    "selected_package": null,
+    "required_pages": null,
+    "product_count": 50,
+    "required_features": [
+      "shopping_cart",
+      "payment_gateway",
+      "upi_payment",
+      "card_payment",
+      "UPI",
+      "Card payments"
+    ],
+    "optional_features": [
+      "WhatsApp automation"
+    ],
+    "excluded_features": [],
+    "future_features": [],
+    "shopping_cart": true,
+    "payment_gateway": true,
+    "authentication": null,
+    "admin_dashboard": null,
+    "whatsapp_integration": false,
+    "whatsapp_automation": false,
+    "cms_required": null,
+    "seo_level": null,
+    "integrations": [],
+    "budget_min": null,
+    "budget_max": 20000,
+    "currency": "INR",
+    "deadline": "30 days",
+    "maintenance_required": null,
+    "care": null,
+    "missing_information": [],
+    "contradictions": [],
+    "evidence": [
+      "[Page 1]  Motorcycle Accessories · Automotive Retail · E-commerce Website · Products 50 · Requested deadline 30 days\n[Page 1] Required  UPI, Card payments, shopping cart, payment gateway\n[Page 1] Client budget  ₹20,000.00\n[Page 2] Optional  WhatsApp automation"
+    ],
+    "skipped": []
+  },
+  "title": "Motorcycle Accessories E-commerce Store",
+  "estimate": {
+    "package": "E-commerce Website",
+    "regular_gap": 19999,
+    "promotional_gap": 4999,
+    "optional_items": [
+      {
+        "label": "WhatsApp automation",
+        "minimum": 2999,
+        "maximum": null
+      }
+    ],
+    "reason": "Storefront with standard checkout, online payments and order management",
+    "alternative": "Start with Launch Website at ₹9,999 regular for up to 3 pages. Feature a few products and take WhatsApp enquiries. Defer the cart, payments and order management. If checkout is essential, launching with 25 products avoids excess setup but keeps the store price.",
+    "included": "Product catalogue, cart, checkout, payment gateway, order management, admin access, responsive, basic SEO",
+    "unknown": [
+      "25 extra products"
+    ],
+    "risks": [
+      "Above regular budget"
+    ],
+    "items": [],
+    "base": 39999,
+    "regular": 39999,
+    "maximum": null,
+    "conditional": 24999,
+    "offer_base": 24999,
+    "monthly": null,
+    "difference": -19999,
+    "budget": "Over budget",
+    "milestones_paise": [
+      1999950,
+      1199970,
+      799980
+    ],
+    "terms": "First 10 confirmed projects only, subject to slot confirmation and 50% advance by expiry. No stacked discounts. Two consolidated design revisions and defined bug-fix warranty. Extra scope billed separately. GST as applicable, domain and hosting unless agreed, transaction and third-party charges excluded. Human quotation required.",
+    "expiry": "2027-01-31",
+    "source": "https://www.cynbit.in/website-development",
+    "version": 1,
+    "completeness": 100,
+    "compatibility": "Assessment needed",
+    "readiness": "Preliminary only"
+  },
+  "restored": true
+}

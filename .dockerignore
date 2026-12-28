@@ -1,0 +1,7 @@
+**
+!backend/
+!backend/*.py
+!backend/*.json
+!backend/*.ttf
+!backend/FONT-LICENSE
+!backend/requirements.txt

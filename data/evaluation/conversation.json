@@ -1,0 +1,55 @@
+{
+  "browser": "161.0.8219.4",
+  "provider": {
+    "ai": "Groq",
+    "database": "Atlas",
+    "retrieval": "MiniLM + FAISS + TF-IDF"
+  },
+  "turns": [
+    "update",
+    "update",
+    "alternative",
+    "proposal"
+  ],
+  "budget": 20000,
+  "optional": [
+    "WhatsApp automation"
+  ],
+  "deadline": "30 days",
+  "estimate": {
+    "package": "E-commerce Website",
+    "reason": "Storefront with standard checkout, online payments and order management",
+    "alternative": "Start with Launch Website at ₹9,999 regular for up to 3 pages with featured items and a WhatsApp contact button. Defer cart, payments, order management and automation. For online sales, start with 25 products to avoid extra setup assessment.",
+    "included": "Product catalogue, cart, checkout, payment gateway, order management, admin access, responsive, basic SEO",
+    "unknown": [
+      "25 extra products"
+    ],
+    "risks": [
+      "Requested Launch Website differs from E-commerce Website",
+      "Above regular budget"
+    ],
+    "items": [],
+    "base": 39999,
+    "regular": 39999,
+    "maximum": null,
+    "conditional": 24999,
+    "offer_base": 24999,
+    "monthly": null,
+    "difference": -19999,
+    "budget": "Over budget",
+    "milestones_paise": [
+      1999950,
+      1199970,
+      799980
+    ],
+    "terms": "First 10 confirmed projects only, subject to slot confirmation and 50% advance by expiry. No stacked discounts. Two consolidated design revisions and defined bug-fix warranty. Extra scope billed separately. GST as applicable, domain and hosting unless agreed, transaction and third-party charges excluded. Human quotation required.",
+    "expiry": "2027-01-31",
+    "source": "https://www.cynbit.in/website-development",
+    "version": 1,
+    "completeness": 100,
+    "compatibility": "Assessment needed",
+    "readiness": "Preliminary only"
+  },
+  "versions": 1,
+  "refresh": true
+}

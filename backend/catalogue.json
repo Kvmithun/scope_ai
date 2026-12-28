@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "source": "https://www.cynbit.in/website-development",
+  "effective": null,
+  "verified": "2026-12-27",
+  "expiry": "2027-01-31",
+  "availability": "Unconfirmed",
+  "currency": "INR",
+  "terms": "First 10 confirmed projects only, subject to slot confirmation and 50% advance by expiry. No stacked discounts. Two consolidated design revisions and defined bug-fix warranty. Extra scope billed separately. GST as applicable, domain and hosting unless agreed, transaction and third-party charges excluded. Human quotation required.",
+  "packages": [
+    {
+      "name": "Launch Website",
+      "regular": 9999,
+      "offer": 4999,
+      "starting": false,
+      "pages": 3,
+      "products": null,
+      "includes": "Responsive, basic UI, contact form, WhatsApp, basic SEO",
+      "excludes": "CMS, checkout"
+    },
+    {
+      "name": "Business Website",
+      "regular": 17999,
+      "offer": 9999,
+      "starting": false,
+      "pages": 7,
+      "products": null,
+      "includes": "Responsive, custom UI, contact form, WhatsApp, basic integrations, analytics, basic SEO",
+      "excludes": "CMS optional, checkout"
+    },
+    {
+      "name": "Business Pro",
+      "regular": 29999,
+      "offer": 19999,
+      "starting": false,
+      "pages": 12,
+      "products": null,
+      "includes": "Premium UI, advanced animations, CMS, advanced SEO, analytics, WhatsApp, contact form, advanced integrations",
+      "excludes": "checkout"
+    },
+    {
+      "name": "E-commerce Website",
+      "regular": 39999,
+      "offer": 24999,
+      "starting": false,
+      "pages": null,
+      "products": 25,
+      "includes": "Product catalogue, cart, checkout, payment gateway, order management, admin access, responsive, basic SEO",
+      "excludes": "transaction fees, subscriptions"
+    },
+    {
+      "name": "Custom Web Application",
+      "regular": 59999,
+      "offer": 35000,
+      "starting": true,
+      "pages": null,
+      "products": null,
+      "includes": "Frontend and backend, database, authentication, admin dashboard, API integrations, custom workflows, deployment, documentation",
+      "excludes": "unassessed scope"
+    }
+  ],
+  "addons": {
+    "page": [
+      750,
+      1500
+    ],
+    "landing": [
+      2999,
+      2999
+    ],
+    "redesign": [
+      4999,
+      null
+    ],
+    "CMS": [
+      2999,
+      null
+    ],
+    "gateway": [
+      2499,
+      null
+    ],
+    "automation": [
+      2999,
+      null
+    ],
+    "API": [
+      null,
+      null
+    ],
+    "migration": [
+      1999,
+      null
+    ]
+  },
+  "monthly": {
+    "Basic": 499,
+    "Growth": 999,
+    "Priority": 1999
+  }
+}

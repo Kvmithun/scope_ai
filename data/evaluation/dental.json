@@ -1,0 +1,125 @@
+{
+  "browser": "161.0.8219.4",
+  "turns": [
+    {
+      "text": "Hi, I own a dental clinic in Bangalore and want to build a website. Can you help me?",
+      "reply": "Sure thing! I’d love to help you create a modern, user‑friendly website for your dental clinic in Bangalore that showcases your services and lets patients get in touch easily.\n\nCould you tell me what key features you’d like—such as appointment booking, online patient records, or a blog?",
+      "used_groq": true,
+      "intent": "update"
+    },
+    {
+      "text": "Patients should be able to request appointments but I will confirm them manually.",
+      "reply": "Got it – you want patients to request appointments through the site, which you’ll then confirm manually.\n\nHow many pages do you envision for the site (e.g., Home, About, Services, Contact, etc.)?",
+      "used_groq": true,
+      "intent": "update"
+    },
+    {
+      "text": "I need five pages with Google Maps, WhatsApp contact and basic SEO.",
+      "reply": "Great, you’d like a 5‑page site for your Bangalore dental clinic that includes Google Maps, WhatsApp contact, appointment request form and basic SEO.\n\nCould you let me know your maximum budget for this project and any deadline you have in mind?",
+      "used_groq": true,
+      "intent": "update"
+    },
+    {
+      "text": "My budget is ₹15,000 and I want to launch within 20 days.",
+      "reply": "I’ve noted your budget of ₹15,000 and a requested timeline of 20 days.\n\nThe Business Website starts at ₹17,999 at regular rates. That is ₹2,999 above your budget. If a promotional slot is confirmed by 2027-01-31, the minimum is ₹9,999.\n\nThe smaller Launch Website package costs ₹9,999 regular. Combine content into 3 pages and start with a contact form. Defer extra pages, integrations and custom workflows until a later phase. Would you like to explore a phased launch?",
+      "used_groq": false,
+      "intent": "update"
+    },
+    {
+      "text": "Is there any cheaper alternative?",
+      "reply": "The smaller Launch Website package costs ₹9,999 regular. Combine content into 3 pages and start with a contact form. Defer extra pages, integrations and custom workflows until a later phase. That would leave ₹5,001 of your budget before any extras. Keep appointment requests manual and group treatments on one page. Would you prefer that or the original layout?",
+      "used_groq": false,
+      "intent": "alternative"
+    },
+    {
+      "text": "Generate my preliminary proposal.",
+      "reply": "I’ve gathered your current requirements below. You can refine them or download a preliminary proposal for review.",
+      "used_groq": false,
+      "intent": "proposal"
+    }
+  ],
+  "scope": {
+    "business_name": null,
+    "business_category": "Dental Clinic",
+    "location": "Bangalore",
+    "objective": "Build a website",
+    "target_customers": null,
+    "existing_website": null,
+    "booking_mode": "Manual enquiries",
+    "industry": "Healthcare / Dental Services",
+    "business_description": "Dental clinic",
+    "project_type": "Website",
+    "selected_package": null,
+    "required_pages": 5,
+    "product_count": null,
+    "required_features": [
+      "Appointment requests"
+    ],
+    "optional_features": [],
+    "excluded_features": [],
+    "future_features": [],
+    "shopping_cart": null,
+    "payment_gateway": null,
+    "authentication": null,
+    "admin_dashboard": null,
+    "whatsapp_integration": true,
+    "whatsapp_automation": false,
+    "cms_required": null,
+    "seo_level": "Basic",
+    "integrations": [
+      "Google Maps"
+    ],
+    "budget_min": null,
+    "budget_max": 15000,
+    "currency": "INR",
+    "deadline": "20 days",
+    "maintenance_required": null,
+    "care": null,
+    "missing_information": [],
+    "contradictions": [],
+    "evidence": [
+      "Hi, I own a dental clinic in Bangalore and want to build a website. Can you help me?",
+      "Patients should be able to request appointments but I will confirm them manually.",
+      "I need five pages with Google Maps, WhatsApp contact and basic SEO.",
+      "My budget is ₹15,000 and I want to launch within 20 days."
+    ],
+    "skipped": []
+  },
+  "title": "Dental Clinic Website",
+  "estimate": {
+    "package": "Business Website",
+    "regular_gap": 2999,
+    "promotional_gap": 0,
+    "optional_items": [],
+    "reason": "Business features or page count",
+    "alternative": "The smaller Launch Website package costs ₹9,999 regular. Combine content into 3 pages and start with a contact form. Defer extra pages, integrations and custom workflows until a later phase.",
+    "included": "Responsive, custom UI, contact form, WhatsApp, basic integrations, analytics, basic SEO",
+    "unknown": [],
+    "risks": [
+      "Above regular budget"
+    ],
+    "items": [],
+    "base": 17999,
+    "regular": 17999,
+    "maximum": 17999,
+    "conditional": 9999,
+    "offer_base": 9999,
+    "monthly": null,
+    "difference": -2999,
+    "budget": "Over budget",
+    "milestones_paise": [
+      899950,
+      539970,
+      359980
+    ],
+    "terms": "First 10 confirmed projects only, subject to slot confirmation and 50% advance by expiry. No stacked discounts. Two consolidated design revisions and defined bug-fix warranty. Extra scope billed separately. GST as applicable, domain and hosting unless agreed, transaction and third-party charges excluded. Human quotation required.",
+    "expiry": "2027-01-31",
+    "source": "https://www.cynbit.in/website-development",
+    "version": 1,
+    "completeness": 100,
+    "compatibility": "Compatible",
+    "readiness": "Preliminary only"
+  },
+  "restored": true,
+  "downloaded": true
+}

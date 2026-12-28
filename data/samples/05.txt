@@ -1,0 +1,1 @@
+Educational institute: student login, fee payment, course management, admin dashboard and attendance tracking.

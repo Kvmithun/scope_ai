@@ -1,0 +1,13 @@
+services:
+  api:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    env_file: backend/.env
+    ports: ["127.0.0.1:8000:8000"]
+    volumes:
+      - demo:/app/db
+    environment:
+      LOCAL_DB: /app/db/demo.sqlite
+volumes:
+  demo: {}

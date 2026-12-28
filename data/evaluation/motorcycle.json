@@ -1,0 +1,141 @@
+{
+  "browser": "161.0.8219.4",
+  "turns": [
+    {
+      "text": "I own a motorcycle accessories shop and want to sell products online.",
+      "reply": "Great to hear you want to bring your motorcycle accessories shop online! We can set up an e‑commerce site that showcases your products, handles cart and checkout, and processes payments. Where are you located and do you have any particular design or feature preferences already in mind?",
+      "used_groq": true,
+      "intent": "update"
+    },
+    {
+      "text": "I have 50 products and need UPI and card payments.",
+      "reply": "You’ve got a solid start: 50 motorcycle accessories, an e‑commerce platform, and UPI/card payments. Let’s pin down the payment gateway specifics and your budget window so we can design the right solution for you.\n\nWhich payment gateway providers do you prefer or have you used before?",
+      "used_groq": true,
+      "intent": "update"
+    },
+    {
+      "text": "My budget is ₹30,000 and I need WhatsApp automation.",
+      "reply": "I’ve noted your budget of ₹30,000.\n\nThe E-commerce Website starts at ₹42,998 at regular rates. That is ₹12,998 above your budget. If a promotional slot is confirmed by 2027-01-31, the minimum is ₹27,998. We still need to price 25 extra products. Payment gateway integration is included.\n\nStart with Launch Website at ₹9,999 regular for up to 3 pages. Feature a few products and take WhatsApp enquiries. Defer the cart, payments and order management. If checkout is essential, launching with 25 products avoids excess setup but keeps the store price. Would you like to explore a phased launch?",
+      "used_groq": false,
+      "intent": "update"
+    },
+    {
+      "text": "Actually my maximum budget is ₹20,000. Make WhatsApp automation optional.",
+      "reply": "I’ve noted your budget of ₹20,000 and optional WhatsApp automation.\n\nThe E-commerce Website starts at ₹39,999 at regular rates. That is ₹19,999 above your budget. If a promotional slot is confirmed by 2027-01-31, the minimum is ₹24,999, still ₹4,999 over budget. We still need to price 25 extra products. Payment gateway integration is included.\n\nStart with Launch Website at ₹9,999 regular for up to 3 pages. Feature a few products and take WhatsApp enquiries. Defer the cart, payments and order management. If checkout is essential, launching with 25 products avoids excess setup but keeps the store price. Would you like to explore a phased launch?",
+      "used_groq": false,
+      "intent": "correction"
+    },
+    {
+      "text": "I want to launch within 30 days.",
+      "reply": "I’ve noted a requested timeline of 30 days.",
+      "used_groq": false,
+      "intent": "update"
+    },
+    {
+      "text": "What can I postpone to reduce the cost?",
+      "reply": "You could delay adding advanced features like a full‑featured admin dashboard, custom analytics, or a dedicated customer support chat. Focusing only on core catalogue, cart, and payment will keep costs down.\n\n**Keep online sales**\n\nKeep checkout and launch with your 25 best sellers. Move the other 25 products to phase two. That avoids an unpriced setup task, but the store itself still starts at ₹39,999 regular. WhatsApp automation is already outside that minimum.\n\n**Start with enquiries**\n\nStart with Launch Website at ₹9,999 regular for up to 3 pages. Feature a few products and take WhatsApp enquiries. Defer the cart, payments and order management.\n\nWhich matters more for launch, online payment or the lower initial cost?",
+      "used_groq": true,
+      "intent": "objection"
+    },
+    {
+      "text": "Generate my proposal.",
+      "reply": "I’ve gathered your current requirements below. You can refine them or download a preliminary proposal for review.",
+      "used_groq": false,
+      "intent": "proposal"
+    }
+  ],
+  "scope": {
+    "business_name": null,
+    "business_category": "Motorcycle Accessories",
+    "location": null,
+    "objective": "Sell products online",
+    "target_customers": null,
+    "existing_website": null,
+    "booking_mode": null,
+    "industry": "Automotive Retail",
+    "business_description": "I own a motorcycle accessories shop and want to sell products online.",
+    "project_type": "E-commerce Website",
+    "selected_package": null,
+    "required_pages": null,
+    "product_count": 50,
+    "required_features": [
+      "UPI",
+      "Card payments"
+    ],
+    "optional_features": [
+      "WhatsApp automation"
+    ],
+    "excluded_features": [],
+    "future_features": [],
+    "shopping_cart": true,
+    "payment_gateway": true,
+    "authentication": null,
+    "admin_dashboard": null,
+    "whatsapp_integration": false,
+    "whatsapp_automation": false,
+    "cms_required": null,
+    "seo_level": null,
+    "integrations": [],
+    "budget_min": null,
+    "budget_max": 20000,
+    "currency": "INR",
+    "deadline": "30 days",
+    "maintenance_required": null,
+    "care": null,
+    "missing_information": [],
+    "contradictions": [],
+    "evidence": [
+      "I own a motorcycle accessories shop and want to sell products online.",
+      "I have 50 products and need UPI and card payments.",
+      "My budget is ₹30,000 and I need WhatsApp automation.",
+      "Actually my maximum budget is ₹20,000. Make WhatsApp automation optional.",
+      "I want to launch within 30 days."
+    ],
+    "skipped": []
+  },
+  "title": "Motorcycle Accessories E-commerce Store",
+  "estimate": {
+    "package": "E-commerce Website",
+    "regular_gap": 19999,
+    "promotional_gap": 4999,
+    "optional_items": [
+      {
+        "label": "WhatsApp automation",
+        "minimum": 2999,
+        "maximum": null
+      }
+    ],
+    "reason": "Storefront with standard checkout, online payments and order management",
+    "alternative": "Start with Launch Website at ₹9,999 regular for up to 3 pages. Feature a few products and take WhatsApp enquiries. Defer the cart, payments and order management. If checkout is essential, launching with 25 products avoids excess setup but keeps the store price.",
+    "included": "Product catalogue, cart, checkout, payment gateway, order management, admin access, responsive, basic SEO",
+    "unknown": [
+      "25 extra products"
+    ],
+    "risks": [
+      "Above regular budget"
+    ],
+    "items": [],
+    "base": 39999,
+    "regular": 39999,
+    "maximum": null,
+    "conditional": 24999,
+    "offer_base": 24999,
+    "monthly": null,
+    "difference": -19999,
+    "budget": "Over budget",
+    "milestones_paise": [
+      1999950,
+      1199970,
+      799980
+    ],
+    "terms": "First 10 confirmed projects only, subject to slot confirmation and 50% advance by expiry. No stacked discounts. Two consolidated design revisions and defined bug-fix warranty. Extra scope billed separately. GST as applicable, domain and hosting unless agreed, transaction and third-party charges excluded. Human quotation required.",
+    "expiry": "2027-01-31",
+    "source": "https://www.cynbit.in/website-development",
+    "version": 1,
+    "completeness": 100,
+    "compatibility": "Assessment needed",
+    "readiness": "Preliminary only"
+  },
+  "restored": true,
+  "downloaded": true
+}

@@ -1,0 +1,14 @@
+{
+  "local_install": "passed",
+  "pytest": 50,
+  "vitest": 5,
+  "build": "passed with chunk size warning",
+  "live_groq": "openai/gpt-oss-20b. Live schema and JSON object completions. Earlier 429 and validation failures surfaced, followed by fresh sessions.",
+  "live_atlas": "Isolated synthetic registrations, chat, proposal export and session restoration.",
+  "real_world": "not evaluated",
+  "docker": "not installed",
+  "deployment": "not attempted",
+  "webkit": "Simulated first response 429, delayed retry against real API, refresh. Layout widths in webkit.json.",
+  "chromium": "See individual scenario files. Each turn records whether a validated provider response participated.",
+  "pipeline": "10/10 package and price outcomes, 6/6 retrieval probes, 54.70 ms mean in offline run."
+}

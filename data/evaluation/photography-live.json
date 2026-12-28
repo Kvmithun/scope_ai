@@ -1,0 +1,256 @@
+{
+  "statuses": [
+    200,
+    200,
+    429
+  ],
+  "turns": [
+    {
+      "status": 200,
+      "text": "Hi, I run a photography studio in Pune and want a website to showcase our work and attract clients.",
+      "reply": "It sounds like you want a stylish website to showcase your photography and attract local clients in Pune.\n\nWould you like to include an online booking form so clients can schedule sessions directly from the site?",
+      "used_groq": true,
+      "intent": "update",
+      "title": "Photography Website",
+      "scope": {
+        "business_name": null,
+        "business_category": "Photography Studio",
+        "location": "Pune",
+        "objective": "Showcase work and attract clients",
+        "target_customers": null,
+        "existing_website": null,
+        "booking_mode": null,
+        "industry": "Photography",
+        "business_description": "Hi, I run a photography studio in Pune and want a website to showcase our work and attract clients.",
+        "project_type": "Website",
+        "selected_package": null,
+        "required_pages": null,
+        "product_count": null,
+        "required_features": [],
+        "optional_features": [],
+        "excluded_features": [],
+        "future_features": [],
+        "shopping_cart": null,
+        "payment_gateway": null,
+        "authentication": null,
+        "admin_dashboard": null,
+        "whatsapp_integration": null,
+        "whatsapp_automation": null,
+        "cms_required": null,
+        "seo_level": null,
+        "integrations": [],
+        "budget_min": null,
+        "budget_max": null,
+        "currency": "INR",
+        "deadline": null,
+        "maintenance_required": null,
+        "care": null,
+        "missing_information": [
+          "required_pages",
+          "budget_max",
+          "deadline"
+        ],
+        "contradictions": [],
+        "evidence": [
+          "Hi, I run a photography studio in Pune and want a website to showcase our work and attract clients."
+        ],
+        "skipped": []
+      },
+      "estimate": {
+        "package": "Launch Website",
+        "regular_gap": null,
+        "promotional_gap": null,
+        "optional_items": [],
+        "reason": "Small informational site, subject to page confirmation",
+        "alternative": "Start with a single enquiry page and request a separate quote before expanding.",
+        "included": "Responsive, basic UI, contact form, WhatsApp, basic SEO",
+        "unknown": [],
+        "risks": [
+          "Incomplete brief"
+        ],
+        "items": [],
+        "base": 9999,
+        "regular": 9999,
+        "maximum": 9999,
+        "conditional": 4999,
+        "offer_base": 4999,
+        "monthly": null,
+        "difference": null,
+        "budget": "Unconfirmed",
+        "milestones_paise": [
+          499950,
+          299970,
+          199980
+        ],
+        "terms": "First 10 confirmed projects only, subject to slot confirmation and 50% advance by expiry. No stacked discounts. Two consolidated design revisions and defined bug-fix warranty. Extra scope billed separately. GST as applicable, domain and hosting unless agreed, transaction and third-party charges excluded. Human quotation required.",
+        "expiry": "2027-01-31",
+        "source": "https://www.cynbit.in/website-development",
+        "version": 1,
+        "completeness": 50,
+        "compatibility": "Compatible",
+        "readiness": "More details needed"
+      },
+      "current": null,
+      "versions": 0
+    },
+    {
+      "status": 200,
+      "text": "I need galleries for weddings and portraits, photographer profiles, a contact form, WhatsApp contact, and an enquiry form for availability. I do not need online payments or a CMS yet.",
+      "reply": "You’re looking for a portfolio‑style site with gallery sections, photographer profiles, contact and enquiry forms, plus WhatsApp contact—no e‑commerce or CMS needed.\n\nHow many main pages do you anticipate (e.g., Home, About, Galleries, Contact, etc.)?",
+      "used_groq": true,
+      "intent": "update",
+      "title": "Photography Website",
+      "scope": {
+        "business_name": null,
+        "business_category": "Photography Studio",
+        "location": "Pune",
+        "objective": "Showcase work and attract clients",
+        "target_customers": null,
+        "existing_website": null,
+        "booking_mode": null,
+        "industry": "Photography",
+        "business_description": "Hi, I run a photography studio in Pune and want a website to showcase our work and attract clients.",
+        "project_type": "Website",
+        "selected_package": null,
+        "required_pages": null,
+        "product_count": null,
+        "required_features": [
+          "CMS"
+        ],
+        "optional_features": [],
+        "excluded_features": [],
+        "future_features": [],
+        "shopping_cart": null,
+        "payment_gateway": true,
+        "authentication": null,
+        "admin_dashboard": null,
+        "whatsapp_integration": true,
+        "whatsapp_automation": false,
+        "cms_required": true,
+        "seo_level": null,
+        "integrations": [],
+        "budget_min": null,
+        "budget_max": null,
+        "currency": "INR",
+        "deadline": null,
+        "maintenance_required": null,
+        "care": null,
+        "missing_information": [
+          "required_pages",
+          "budget_max",
+          "deadline"
+        ],
+        "contradictions": [],
+        "evidence": [
+          "Hi, I run a photography studio in Pune and want a website to showcase our work and attract clients.",
+          "I need galleries for weddings and portraits, photographer profiles, a contact form, WhatsApp contact, and an enquiry form for availability. I do not need online payments or a CMS yet."
+        ],
+        "skipped": []
+      },
+      "estimate": {
+        "package": "Business Website",
+        "regular_gap": null,
+        "promotional_gap": null,
+        "optional_items": [],
+        "reason": "Business features or page count",
+        "alternative": "The smaller Launch Website package costs ₹9,999 regular. Combine content into 3 pages and start with a contact form. Defer extra pages, integrations and custom workflows until a later phase.",
+        "included": "Responsive, custom UI, contact form, WhatsApp, basic integrations, analytics, basic SEO",
+        "unknown": [],
+        "risks": [
+          "Incomplete brief"
+        ],
+        "items": [
+          {
+            "label": "CMS",
+            "quantity": 1,
+            "minimum": 2999,
+            "maximum": null
+          },
+          {
+            "label": "gateway",
+            "quantity": 1,
+            "minimum": 2499,
+            "maximum": null
+          }
+        ],
+        "base": 17999,
+        "regular": 23497,
+        "maximum": null,
+        "conditional": 15497,
+        "offer_base": 9999,
+        "monthly": null,
+        "difference": null,
+        "budget": "Unconfirmed",
+        "milestones_paise": [
+          1174850,
+          704910,
+          469940
+        ],
+        "terms": "First 10 confirmed projects only, subject to slot confirmation and 50% advance by expiry. No stacked discounts. Two consolidated design revisions and defined bug-fix warranty. Extra scope billed separately. GST as applicable, domain and hosting unless agreed, transaction and third-party charges excluded. Human quotation required.",
+        "expiry": "2027-01-31",
+        "source": "https://www.cynbit.in/website-development",
+        "version": 1,
+        "completeness": 57,
+        "compatibility": "Compatible",
+        "readiness": "More details needed"
+      },
+      "current": null,
+      "versions": 0
+    },
+    {
+      "status": 429,
+      "text": "My budget is ₹18,000 and I originally thought ₹25,000, but my maximum is now ₹18,000. I want to launch in 30 days. Which package fits and what would it cost?",
+      "detail": "The AI assistant is busy. This message was not saved. Retry in 864 seconds."
+    }
+  ],
+  "restored_scope": {
+    "business_name": null,
+    "business_category": "Photography Studio",
+    "location": "Pune",
+    "objective": "Showcase work and attract clients",
+    "target_customers": null,
+    "existing_website": null,
+    "booking_mode": null,
+    "industry": "Photography",
+    "business_description": "Hi, I run a photography studio in Pune and want a website to showcase our work and attract clients.",
+    "project_type": "Website",
+    "selected_package": null,
+    "required_pages": null,
+    "product_count": null,
+    "required_features": [
+      "CMS"
+    ],
+    "optional_features": [],
+    "excluded_features": [],
+    "future_features": [],
+    "shopping_cart": null,
+    "payment_gateway": true,
+    "authentication": null,
+    "admin_dashboard": null,
+    "whatsapp_integration": true,
+    "whatsapp_automation": false,
+    "cms_required": true,
+    "seo_level": null,
+    "integrations": [],
+    "budget_min": null,
+    "budget_max": null,
+    "currency": "INR",
+    "deadline": null,
+    "maintenance_required": null,
+    "care": null,
+    "missing_information": [
+      "required_pages",
+      "budget_max",
+      "deadline"
+    ],
+    "contradictions": [],
+    "evidence": [
+      "Hi, I run a photography studio in Pune and want a website to showcase our work and attract clients.",
+      "I need galleries for weddings and portraits, photographer profiles, a contact form, WhatsApp contact, and an enquiry form for availability. I do not need online payments or a CMS yet."
+    ],
+    "skipped": []
+  },
+  "restored_title": "Photography Website",
+  "restored_versions": 0,
+  "proposal": null
+}

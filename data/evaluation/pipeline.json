@@ -1,0 +1,108 @@
+{
+  "mode": "MiniLM + FAISS + TF-IDF",
+  "package": 1.0,
+  "pricing": 1.0,
+  "recall_at_3": 1.0,
+  "review": 0.3,
+  "mean_ms": 54.7,
+  "cases": [
+    {
+      "case": 1,
+      "ms": 396.3,
+      "expected": "E-commerce Website",
+      "actual": "E-commerce Website",
+      "price": 42998,
+      "expected_price": 42998,
+      "review": true
+    },
+    {
+      "case": 2,
+      "ms": 18.7,
+      "expected": "Business Website",
+      "actual": "Business Website",
+      "price": 17999,
+      "expected_price": 17999,
+      "review": false
+    },
+    {
+      "case": 3,
+      "ms": 17.4,
+      "expected": "Custom Web Application",
+      "actual": "Custom Web Application",
+      "price": 59999,
+      "expected_price": 59999,
+      "review": false
+    },
+    {
+      "case": 4,
+      "ms": 19.0,
+      "expected": "Launch Website",
+      "actual": "Launch Website",
+      "price": 9999,
+      "expected_price": 9999,
+      "review": false
+    },
+    {
+      "case": 5,
+      "ms": 17.3,
+      "expected": "Custom Web Application",
+      "actual": "Custom Web Application",
+      "price": 62498,
+      "expected_price": 62498,
+      "review": false
+    },
+    {
+      "case": 6,
+      "ms": 16.5,
+      "expected": "Website redesign",
+      "actual": "Website redesign",
+      "price": 6998,
+      "expected_price": 6998,
+      "review": false
+    },
+    {
+      "case": 7,
+      "ms": 14.1,
+      "expected": "Needs Clarification",
+      "actual": "Needs Clarification",
+      "price": null,
+      "expected_price": null,
+      "review": true
+    },
+    {
+      "case": 8,
+      "ms": 17.1,
+      "expected": "E-commerce Website",
+      "actual": "E-commerce Website",
+      "price": 39999,
+      "expected_price": 39999,
+      "review": true
+    },
+    {
+      "case": 9,
+      "ms": 16.5,
+      "expected": "Launch Website",
+      "actual": "Launch Website",
+      "price": 9999,
+      "expected_price": 9999,
+      "review": false
+    },
+    {
+      "case": 10,
+      "ms": 14.1,
+      "expected": "Launch Website",
+      "actual": "Launch Website",
+      "price": 9999,
+      "expected_price": 9999,
+      "review": false
+    }
+  ],
+  "queries": {
+    "checkout cart": "E-commerce Website",
+    "authentication database": "Custom Web Application",
+    "CMS analytics": "Business Pro",
+    "rent tracking": "TenantEase",
+    "maintenance backups": "maintenance",
+    "automation agents": "AI agents"
+  }
+}

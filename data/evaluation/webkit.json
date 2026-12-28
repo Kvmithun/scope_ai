@@ -1,0 +1,12 @@
+{
+  "webkit": "27.2",
+  "mock429": true,
+  "retrySameId": true,
+  "restoredCount": 1,
+  "widths": [
+    1440,
+    1280,
+    1024,
+    390
+  ]
+}
