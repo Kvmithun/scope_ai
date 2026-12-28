@@ -1,5 +1,64 @@
 # Cynbit ScopeAI
 
+AI-Powered Client Discovery, Requirement Engineering and Automated Proposal Generation Platform
+
+Developed by Mithun K V for the AI/ML Engineer Internship Assessment at Cynbit Technologies. This is an independent assessment prototype, not an officially deployed Cynbit product.
+
+![ScopeAI discovery workspace](screenshots/discovery.png)
+
+## How to Access ScopeAI
+
+Run the backend at `http://localhost:8000` and the frontend at `http://localhost:5173`. Swagger is available at `http://localhost:8000/docs`; health is checked at `http://localhost:8000/api/health`.
+
+| Access | URL | Credentials | Purpose |
+|---|---|---|---|
+| Guest demo | `http://localhost:5173` | No email or password | Try Demo and run a temporary discovery |
+| Client | `/login` | Register your own email and password | Save projects, sessions and proposals |
+| Administrator | `/admin-login` | Use local `ADMIN_EMAIL` and generated `ADMIN_PASSWORD` | Review dashboard and synthetic demos |
+
+To create administrator credentials, run `cd backend`, activate the virtual environment, install requirements, and run `python setup_env.py`. Read the generated `backend/.env` privately; never publish it. The generated password may differ between installations.
+
+## Quick Start
+
+```bash
+git clone https://github.com/Kvmithun/scope_ai.git
+cd scope_ai/backend
+python -m venv .venv
+source .venv/bin/activate          # Windows: .venv\\Scripts\\activate
+pip install -r requirements.txt
+python setup_env.py
+python train.py
+uvicorn main:app --reload --port 8000
+```
+
+In another terminal:
+
+```bash
+cd scope_ai/frontend
+npm install
+npm run dev
+```
+
+Guest mode can run without Groq or MongoDB credentials. Groq live inference requires `GROQ_API_KEY`; MongoDB persistence requires `MONGODB_URI`. See `backend/.env.example` for safe placeholders.
+
+## Verification
+
+- Backend: 51 tests passed with `backend/.venv/bin/pytest -q`.
+- Frontend: 5 tests passed with `npm test -- --run`.
+- Production build: passed with `npm run build`.
+
+These are software verification results, not claims of model accuracy or production deployment.
+
+## Final Documentation
+
+| Document | Purpose | PDF |
+|---|---|---|
+| AI Opportunity and Business Problem | Business rationale and opportunity analysis | [View PDF](reports/01_AI_Opportunity_and_Business_Problem.pdf) |
+| Technical Approach Report | Architecture, AI/ML, retrieval and evaluation | [View PDF](reports/02_Technical_Approach_Report.pdf) |
+| Complete Project Documentation | Master application and repository reference | [View PDF](reports/03_Complete_Project_Documentation.pdf) |
+| Installation and Execution Guide | Beginner-friendly setup and troubleshooting | [View PDF](reports/04_Installation_and_Execution_Guide.pdf) |
+| Project Demonstration Guide | Visual workflow and narration script | [View PDF](reports/05_Project_Demonstration_Guide.pdf) |
+
 **From client requirements to project-ready proposals.** An independent internship prototype. No affiliation, production rollout or official quotation is implied.
 
 ![ScopeAI discovery workspace](screenshots/discovery.png)
